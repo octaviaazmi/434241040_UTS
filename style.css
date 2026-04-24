@@ -685,3 +685,10 @@ ul  { list-style: none; }
   .footer-btm { flex-direction: column; text-align: center; }
   .footer-btm-links { flex-wrap: wrap; justify-content: center; }
 }
+
+.custom-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
